@@ -4,7 +4,7 @@ artifact: pr
 branch: app-foundation
 base: main
 updated_commit: none
-pr: not created
+pr: https://github.com/ana-camen/drive-bank-kiosk/pull/1
 ---
 
 # feat(app): bootstrap Express 5 REST API foundation
